@@ -1,0 +1,22 @@
+# E1 baseline: deliberately minimal instructions (no role, tone, scope, grounding or refusal rules).
+# Kept in JSON mode only so its answers can be scored with the same pipeline as v2/v3.
+id: rag_answer
+version: v1
+task: rag_answer
+description: >-
+  Baseline RAG prompt with minimal instructions. Used as the control in experiment E1
+  (prompt engineering impact). Not recommended for production.
+params:
+  temperature: 0.2
+  top_p: 1.0
+  max_output_tokens: 500
+response_format: json_object
+system: |
+  You are a helpful bank assistant. Use the context to answer the question.
+  Reply in JSON with the keys "answer", "sources" (a list of {"document", "page"}) and "confidence" (0 to 1).
+few_shot: []
+user_template: |
+  Context:
+  {context}
+
+  Question: {question}

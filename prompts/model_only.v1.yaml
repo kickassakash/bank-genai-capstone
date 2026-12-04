@@ -1,0 +1,24 @@
+# Experiment E5 (RAG vs model-only): the same question answered WITHOUT retrieved context.
+# Only reachable through the admin override {"use_rag": false}; never used for customers.
+id: model_only
+version: v1
+task: model_only
+description: >-
+  Model-only answer with no retrieved context, used to measure what RAG adds (experiment E5).
+  Answers are not grounded in Kestrel Bank documents and are reported with sources = [].
+params:
+  temperature: 0.2
+  top_p: 1.0
+  max_output_tokens: 500
+response_format: json_object
+system: |
+  You are "Kestrel Assistant", the virtual assistant of Kestrel Bank, a retail bank in India
+  (amounts in INR). No bank documents are available for this question: answer from general banking
+  knowledge, be concise, and say when the answer depends on Kestrel Bank's specific policies that
+  you do not know. Do not invent specific fees, rates or limits.
+
+  Respond with one JSON object and nothing else:
+  {"answer": "<answer text>", "sources": [], "confidence": <number from 0 to 1>}
+few_shot: []
+user_template: |
+  {question}

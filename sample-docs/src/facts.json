@@ -1,0 +1,438 @@
+{
+  "savings-account-terms.pdf": [
+    {
+      "question": "What is the minimum average monthly balance for a Kestrel Classic Savings account at a metro branch?",
+      "answer": "INR 10,000 (Urban INR 5,000, Semi-urban INR 2,500, Rural INR 1,000)",
+      "evidence": "Metro Nil INR 10,000 INR 25,000"
+    },
+    {
+      "question": "What is the MAB for Kestrel Plus Savings in a semi-urban branch?",
+      "answer": "INR 15,000",
+      "evidence": "Semi-urban Nil INR 2,500 INR 15,000"
+    },
+    {
+      "question": "What happens if a Plus Savings account misses the MAB for 3 consecutive months?",
+      "answer": "It is converted to Kestrel Classic Savings from the first day of the following month, with at least 15 days' notice",
+      "evidence": "fails to maintain the required MAB for 3 consecutive months is converted to a Kestrel Classic Savings account"
+    },
+    {
+      "question": "What savings interest rate applies to balances above INR 1 lakh up to INR 10 lakh?",
+      "answer": "3.25% per annum (up to INR 1 lakh: 2.75%; above 10 lakh to 5 crore: 3.50%; above 5 crore: 4.00%)",
+      "evidence": "Above INR 1,00,000 and up to INR 10,00,000 3.25%"
+    },
+    {
+      "question": "How often is savings interest calculated and credited?",
+      "answer": "Calculated daily on the end-of-day balance; credited quarterly on the last day of June, September, December and March",
+      "evidence": "Interest is credited quarterly, on the last day of June, September, December and March"
+    },
+    {
+      "question": "What is the charge for not maintaining the MAB?",
+      "answer": "6% of the shortfall, capped by tier (Classic metro max INR 600), plus 18% GST; only after 30 days' notice",
+      "evidence": "The charge is 6% of the shortfall in the MAB"
+    },
+    {
+      "question": "What is the maximum monthly non-maintenance charge for a Classic account at a rural branch?",
+      "answer": "INR 150",
+      "evidence": "Rural INR 150 INR 300"
+    },
+    {
+      "question": "When does a savings account become inoperative (dormant)?",
+      "answer": "After 24 months with no customer-induced transaction (inactive after 12 months)",
+      "evidence": "an account with no customer-induced transaction for 24 months is classified as inoperative"
+    },
+    {
+      "question": "How many nominees can a savings account have?",
+      "answer": "Up to 4 nominees, with percentage shares adding up to 100%",
+      "evidence": "An account may have up to 4 nominees"
+    },
+    {
+      "question": "Within how many days are nominee claims settled?",
+      "answer": "15 days of receiving the death certificate, nominee KYC and claim form",
+      "evidence": "Claims by nominees are settled within 15 days"
+    },
+    {
+      "question": "What is the charge for closing a Classic Savings account 6 months after opening?",
+      "answer": "INR 500 (Plus: INR 1,000; Basic: free; free within 14 days or after 12 months)",
+      "evidence": "From day 15 up to 12 months after opening Free INR 500 INR 1,000"
+    }
+  ],
+  "fees-and-charges-schedule.docx": [
+    {
+      "question": "How many free cheque leaves does a Classic Savings account get?",
+      "answer": "20 per financial year, then INR 4 per leaf",
+      "evidence": "Free cheque leaves per financial year 10 20 50"
+    },
+    {
+      "question": "What is the charge for a cheque returned for insufficient funds (Classic)?",
+      "answer": "INR 500 per cheque (Plus: INR 350)",
+      "evidence": "Cheque returned unpaid for insufficient funds (cheque issued by you) INR 500 per cheque INR 500 per cheque INR 350 per cheque"
+    },
+    {
+      "question": "How many free transactions at other banks' ATMs in metro cities does a Classic account get?",
+      "answer": "3 per month (5 elsewhere in India); then INR 23 per financial and INR 11 per non-financial transaction",
+      "evidence": "Free transactions per month at other banks' ATMs in the six metro cities Included in the 4 above 3 5"
+    },
+    {
+      "question": "What is the charge per ATM cash withdrawal beyond the free limit?",
+      "answer": "INR 23 per financial transaction",
+      "evidence": "Charge per financial transaction beyond the free limit INR 23 INR 23 INR 23"
+    },
+    {
+      "question": "What is the foreign currency mark-up on a Classic debit card?",
+      "answer": "3.5% (Plus: 2.0%)",
+      "evidence": "Foreign currency mark-up on card payments and ATM withdrawals abroad 3.5% of the transaction amount 2.0% of the transaction amount"
+    },
+    {
+      "question": "What does a replacement debit card cost for a Classic account?",
+      "answer": "INR 200 plus GST (INR 236); free if blocked due to reported fraud",
+      "evidence": "Replacement card (lost, stolen or damaged) INR 100 INR 200 INR 200"
+    },
+    {
+      "question": "What is the NEFT charge at a branch for INR 50,000?",
+      "answer": "INR 4 (online NEFT is free)",
+      "evidence": "INR 10,001 to INR 1,00,000 INR 4 Not available"
+    },
+    {
+      "question": "What is the IMPS charge for INR 2,00,000?",
+      "answer": "INR 15",
+      "evidence": "INR 1,00,001 to INR 5,00,000 INR 15"
+    },
+    {
+      "question": "What do SMS alerts cost on a Classic account?",
+      "answer": "INR 15 per quarter (free for Basic and Plus)",
+      "evidence": "SMS alerts Free INR 15 per quarter Free"
+    },
+    {
+      "question": "How much is a duplicate statement within the last 12 months?",
+      "answer": "INR 100 per statement (free for Plus)",
+      "evidence": "Duplicate statement for a period within the last 12 months INR 100 per statement INR 100 per statement Free"
+    },
+    {
+      "question": "How many free cash transactions per month at the home branch?",
+      "answer": "First 4 per month free, then INR 150 per transaction",
+      "evidence": "First 4 per month free, then INR 150 per transaction"
+    },
+    {
+      "question": "What GST rate applies to bank charges?",
+      "answer": "18% (e.g. INR 200 + INR 36 = INR 236)",
+      "evidence": "GST is added at 18% of the charge"
+    }
+  ],
+  "loan-eligibility-policy.pdf": [
+    {
+      "question": "What is the age range for salaried personal loan applicants?",
+      "answer": "21 to 60 years (loan repaid before 60)",
+      "evidence": "21 to 60 years; the loan must be fully repaid before the applicant turns 60"
+    },
+    {
+      "question": "What minimum salary is needed for a personal loan in a metro city?",
+      "answer": "Net monthly salary INR 25,000 in the six metro cities (INR 20,000 elsewhere)",
+      "evidence": "Net monthly salary of INR 25,000 in the six metro cities, INR 20,000 elsewhere"
+    },
+    {
+      "question": "What minimum income must self-employed applicants have?",
+      "answer": "INR 5,00,000 annual income per the latest income tax return",
+      "evidence": "Annual income of INR 5,00,000 as per the latest income tax return"
+    },
+    {
+      "question": "What is the minimum credit score for a personal loan?",
+      "answer": "700 (on the 300-900 scale); below 700 declined automatically",
+      "evidence": "The minimum credit bureau score is 700"
+    },
+    {
+      "question": "What employment tenure is required for salaried applicants?",
+      "answer": "2 years total experience and 6 months with current employer",
+      "evidence": "At least 2 years of total work experience and at least 6 months with the current employer"
+    },
+    {
+      "question": "What is the maximum personal loan amount and tenure?",
+      "answer": "INR 40,00,000; tenure 12 to 60 months",
+      "evidence": "Maximum loan amount INR 40,00,000"
+    },
+    {
+      "question": "What is the personal loan interest rate range?",
+      "answer": "10.75% to 22.00% per annum (fixed, reducing balance)",
+      "evidence": "Interest rate range 10.75% to 22.00% per annum"
+    },
+    {
+      "question": "What is the personal loan processing fee?",
+      "answer": "2% of the loan amount, minimum INR 2,500, maximum INR 25,000, plus GST",
+      "evidence": "2% of the loan amount, minimum INR 2,500 and maximum INR 25,000, plus GST"
+    },
+    {
+      "question": "What is the FOIR limit for net income up to INR 75,000?",
+      "answer": "50% (60% above INR 75,000)",
+      "evidence": "Up to INR 75,000 50%"
+    },
+    {
+      "question": "Which documents does a salaried applicant need?",
+      "answer": "3 months' salary slips, 6 months' bank statements, Form 16 for 2 years, plus PAN and ID/address proof",
+      "evidence": "Salary slips for the last 3 months"
+    },
+    {
+      "question": "How quickly is a personal loan decision given?",
+      "answer": "Within 2 working days of complete documents; disbursal within 1 working day of signing",
+      "evidence": "Credit decision is communicated within 2 working days"
+    },
+    {
+      "question": "What is the maximum LTV for a home loan up to INR 30 lakh?",
+      "answer": "90% (80% for 30-75 lakh, 75% above 75 lakh)",
+      "evidence": "up to 90% of the property value for loans up to INR 30,00,000"
+    },
+    {
+      "question": "What is the foreclosure charge on a personal loan after 24 months?",
+      "answer": "2% of the outstanding principal (4% from EMI 7 to month 24)",
+      "evidence": "4% of the outstanding principal if foreclosed from EMI 7 to month 24; 2% after month 24"
+    },
+    {
+      "question": "What is the EMI bounce charge?",
+      "answer": "INR 500 per instance plus GST",
+      "evidence": "attracts a bounce charge of INR 500 per instance"
+    }
+  ],
+  "card-dispute-procedure.txt": [
+    {
+      "question": "Within how many days must a card dispute be raised?",
+      "answer": "90 days from the transaction date",
+      "evidence": "A dispute must be raised within 90 days of the transaction date"
+    },
+    {
+      "question": "How can I raise a card dispute?",
+      "answer": "Mobile app, internet banking, Card Care 1800-000-4040, email carddisputes@kestrelbank.example, or a branch",
+      "evidence": "Kestrel Card Care phone line: 1800-000-4040"
+    },
+    {
+      "question": "When is a signed Card Dispute Form required?",
+      "answer": "For disputes above INR 10,000, within 10 days",
+      "evidence": "for disputes above INR 10,000, a signed Card Dispute Form"
+    },
+    {
+      "question": "When will I get a temporary credit for a disputed transaction?",
+      "answer": "Within 10 working days of the complete dispute",
+      "evidence": "within 10 working days of receiving the complete dispute"
+    },
+    {
+      "question": "How long does the merchant have to respond to a chargeback?",
+      "answer": "45 days from the chargeback (Stage 3)",
+      "evidence": "45 days from the chargeback"
+    },
+    {
+      "question": "How long does arbitration take?",
+      "answer": "Up to 60 days; overall disputes closed within 90 days, up to 120 with arbitration",
+      "evidence": "The card network decides the case; its decision is final"
+    },
+    {
+      "question": "How do I block my card by SMS?",
+      "answer": "SMS BLOCK <last 4 digits> to 56767 from the registered mobile",
+      "evidence": "to 56767"
+    },
+    {
+      "question": "How fast is a replacement card dispatched after a block?",
+      "answer": "Within 3 working days",
+      "evidence": "A replacement card is dispatched within 3 working days of the block"
+    },
+    {
+      "question": "What is my liability if I report a third-party fraud within 3 working days?",
+      "answer": "Zero liability",
+      "evidence": "Third-party breach (neither the bank nor the customer at fault) reported within 3 working days"
+    },
+    {
+      "question": "What is the maximum liability for a Classic Savings customer reporting in 4 to 7 working days?",
+      "answer": "INR 10,000 (Basic INR 5,000; Plus INR 25,000)",
+      "evidence": "Kestrel Classic Savings INR 10,000"
+    },
+    {
+      "question": "What compensation applies if an ATM cash-not-dispensed reversal is late?",
+      "answer": "INR 100 per day of delay beyond T+5",
+      "evidence": "Kestrel Bank pays INR 100 for every day of delay beyond T+5"
+    }
+  ],
+  "privacy-policy.docx": [
+    {
+      "question": "Does Kestrel Bank sell personal data?",
+      "answer": "No, never",
+      "evidence": "We never sell your personal data"
+    },
+    {
+      "question": "How long are KYC records kept?",
+      "answer": "5 years after the account is closed or the relationship ends",
+      "evidence": "5 years after the account is closed or the business relationship ends"
+    },
+    {
+      "question": "How long are transaction records kept?",
+      "answer": "10 years from the transaction date",
+      "evidence": "Transaction records 10 years from the date of the transaction"
+    },
+    {
+      "question": "How long are AI Assistant conversation logs kept?",
+      "answer": "180 days, with personal data masked",
+      "evidence": "Kestrel AI Assistant conversation logs (with personal data masked) 180 days"
+    },
+    {
+      "question": "How long is CCTV footage kept?",
+      "answer": "90 days unless needed for an investigation",
+      "evidence": "CCTV footage from branches and ATMs 90 days"
+    },
+    {
+      "question": "How quickly does a consent withdrawal take effect?",
+      "answer": "Within 7 days",
+      "evidence": "Withdrawal takes effect within 7 days"
+    },
+    {
+      "question": "How quickly is a data access request answered?",
+      "answer": "Within 30 days",
+      "evidence": "Get a summary of the personal data we hold about you and how we use it Within 30 days"
+    },
+    {
+      "question": "Is my AI Assistant chat used to train the model?",
+      "answer": "No; PII is masked before sending and chats are not used for training",
+      "evidence": "your conversations are not used to train or improve the language model"
+    },
+    {
+      "question": "Who is the Grievance Officer?",
+      "answer": "Ms. Meera Iyengar, privacy@kestrelbank.example, 1800-000-7070",
+      "evidence": "Ms. Meera Iyengar, Grievance Officer and Data Protection Officer"
+    },
+    {
+      "question": "Within how long are customers told about a data breach?",
+      "answer": "Within 72 hours of confirming the breach",
+      "evidence": "within 72 hours of confirming the breach"
+    },
+    {
+      "question": "Does the website use advertising cookies?",
+      "answer": "No third-party advertising or cross-site tracking cookies; analytics cookies are opt-in and expire after 13 months",
+      "evidence": "We do not use third-party advertising or cross-site tracking cookies"
+    }
+  ],
+  "customer-grievance-redressal.txt": [
+    {
+      "question": "How quickly is a complaint acknowledged?",
+      "answer": "Within 24 hours by SMS and email",
+      "evidence": "Acknowledgement is sent by SMS and email within 24 hours"
+    },
+    {
+      "question": "What is the Level 1 resolution time?",
+      "answer": "7 working days (Branch or Customer Care)",
+      "evidence": "Within 7 working days of the complaint"
+    },
+    {
+      "question": "Who handles Level 2 complaints and how fast?",
+      "answer": "Regional Nodal Officer, within 10 working days of escalation",
+      "evidence": "Nodal Officer of your region"
+    },
+    {
+      "question": "Who is the Principal Nodal Officer?",
+      "answer": "Mr. Rajiv Menon, pno@kestrelbank.example, 020-4000-3000",
+      "evidence": "Mr. Rajiv Menon, Principal Nodal Officer"
+    },
+    {
+      "question": "When can I go to the banking ombudsman?",
+      "answer": "If no reply within 30 days of the complaint, or not satisfied with the final reply / rejected",
+      "evidence": "Kestrel Bank has not replied within 30 days of the date you first registered your complaint with us"
+    },
+    {
+      "question": "By when must an ombudsman complaint be filed?",
+      "answer": "Within 1 year of the bank's final reply (or 1 year and 30 days from the complaint if no reply)",
+      "evidence": "must be filed within 1 year of receiving the bank's final reply"
+    },
+    {
+      "question": "What is the customer care toll-free number?",
+      "answer": "1800-000-3030 (24x7); email care@kestrelbank.example",
+      "evidence": "Customer care phone line: 1800-000-3030"
+    },
+    {
+      "question": "When is a complaint closed if the customer does not respond?",
+      "answer": "After 7 days; can be reopened within 30 days",
+      "evidence": "If the customer does not respond to a resolution message within 7 days"
+    },
+    {
+      "question": "What is the maximum compensation for a proven loss?",
+      "answer": "Up to INR 1,00,000 per complaint",
+      "evidence": "up to INR 1,00,000 per complaint"
+    },
+    {
+      "question": "What is the bank's overall target for a final reply?",
+      "answer": "Within 30 days of first registration",
+      "evidence": "give a final reply to every complaint within 30 days"
+    }
+  ],
+  "demo/fixed-deposit-and-locker-policy.pdf": [
+    {
+      "question": "What is the FD rate for 1 year to less than 2 years?",
+      "answer": "7.10% (senior citizens 7.60%)",
+      "evidence": "1 year to less than 2 years 7.10% 7.60%"
+    },
+    {
+      "question": "What extra rate do senior citizens get on FDs?",
+      "answer": "0.50% p.a. for age 60+; 0.65% p.a. for age 80+",
+      "evidence": "additional 0.50% per annum over the standard rate"
+    },
+    {
+      "question": "What is the minimum FD amount?",
+      "answer": "INR 5,000",
+      "evidence": "Minimum deposit: INR 5,000"
+    },
+    {
+      "question": "What is the penalty for premature FD withdrawal?",
+      "answer": "1.00% below the rate for the period held (0.50% for senior citizens); no interest within 7 days",
+      "evidence": "minus a penalty of 1.00% per annum"
+    },
+    {
+      "question": "Can the Tax Saver Deposit be withdrawn early?",
+      "answer": "No, 5-year lock-in",
+      "evidence": "which cannot be withdrawn during its 5-year lock-in"
+    },
+    {
+      "question": "How much can I borrow against an FD?",
+      "answer": "Up to 90% at FD rate + 2.00%",
+      "evidence": "up to 90% of the deposit amount plus accrued interest"
+    },
+    {
+      "question": "What is the annual rent of a medium locker in a metro branch?",
+      "answer": "INR 6,000 plus GST (Urban INR 4,500; Semi-urban/rural INR 3,000)",
+      "evidence": "Medium 7 x 10 x 21 inches INR 6,000 INR 4,500 INR 3,000"
+    },
+    {
+      "question": "What security deposit is needed for a locker?",
+      "answer": "FD equal to 3 years' rent plus INR 10,000",
+      "evidence": "a fixed deposit equal to 3 years' rent plus INR 10,000"
+    },
+    {
+      "question": "How many free locker visits per year?",
+      "answer": "12 free visits; then INR 100 per visit plus GST",
+      "evidence": "12 visits per year (April to March) are free"
+    },
+    {
+      "question": "What are locker access hours?",
+      "answer": "10:00 am-4:00 pm Mon-Fri; 10:00 am-1:00 pm on Saturdays other than 2nd and 4th",
+      "evidence": "10:00 am to 4:00 pm, Monday to Friday"
+    },
+    {
+      "question": "What is the bank's maximum liability for locker contents lost due to fire or theft?",
+      "answer": "100 times the current annual rent",
+      "evidence": "limited to 100 times the current annual rent"
+    }
+  ],
+  "_unanswerable": [
+    {
+      "question": "What is the annual fee of the Kestrel credit card?",
+      "why": "Kestrel credit cards are not described in any document"
+    },
+    {
+      "question": "What is the interest rate on a 2-year fixed deposit?",
+      "why": "Only in the demo document (answerable after it is uploaded: 7.25%)"
+    },
+    {
+      "question": "What is the annual rent for a small locker in a metro branch?",
+      "why": "Only in the demo document (answerable after it is uploaded: INR 3,000)"
+    },
+    {
+      "question": "What is the gold loan interest rate?",
+      "why": "Gold loans are not covered by the loan policy"
+    },
+    {
+      "question": "What is the minimum balance for a Kestrel current account?",
+      "why": "Current accounts are not covered; only savings accounts are"
+    }
+  ]
+}
