@@ -1,0 +1,4 @@
+httpx==0.29.0
+openai==3.63.0
+PyYAML==6.0.4
+python-dotenv==1.2.4
