@@ -113,7 +113,7 @@ class EventConsumer(threading.Thread):
         self.handler = handler
         self.prefetch = prefetch
         self.connected = False
-        self._stop = threading.Event()
+        self._stop_event = threading.Event()
         self._conn = None
 
     def _on_message(self, ch, method, properties, body):
@@ -137,7 +137,7 @@ class EventConsumer(threading.Thread):
 
     def run(self) -> None:
         backoff = 1
-        while not self._stop.is_set():
+        while not self._stop_event.is_set():
             try:
                 params = pika.URLParameters(self.url)
                 params.heartbeat = 30
@@ -156,7 +156,7 @@ class EventConsumer(threading.Thread):
                 self.connected = True
                 backoff = 1
                 log.info("consumer connected", extra={"fields": {"queue": self.queue, "bindings": self.bindings}})
-                while not self._stop.is_set():
+                while not self._stop_event.is_set():
                     self._conn.process_data_events(time_limit=1)
             except Exception as exc:
                 self.connected = False
@@ -173,4 +173,4 @@ class EventConsumer(threading.Thread):
                     pass
 
     def stop(self) -> None:
-        self._stop.set()
+        self._stop_event.set()

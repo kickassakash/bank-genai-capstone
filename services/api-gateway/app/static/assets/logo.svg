@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kestrel Bank">
+  <defs>
+    <linearGradient id="kb-wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fc7bd"/>
+      <stop offset="1" stop-color="#0a7a75"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0b2545"/>
+  <path d="M10 41C20 23 36 15 55 12C45 20 41 27 39 36C34 31.5 25 33 10 41Z" fill="url(#kb-wing)"/>
+  <path d="M21 43.5C29 38.5 36 39.5 41 47C34.5 47.5 27.5 47 21 43.5Z" fill="#7fd6cf"/>
+  <circle cx="45.5" cy="19.5" r="1.8" fill="#0b2545"/>
+</svg>

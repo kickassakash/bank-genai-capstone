@@ -52,7 +52,7 @@ services:
       start_period: 20s
 
   qdrant:
-    image: qdrant/qdrant:v1.13.4
+    image: qdrant/qdrant:v1.20.3
     restart: unless-stopped
     ports: ["127.0.0.1:6333:6333"]
     volumes: [qdrant-data:/qdrant/storage]
@@ -150,6 +150,7 @@ services:
       AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING:?set AZURE_STORAGE_CONNECTION_STRING in .env}
       AZURE_STORAGE_CONTAINER: ${AZURE_STORAGE_CONTAINER:-bank-policies}
       MAX_UPLOAD_MB: "10"
+      BLOB_HEALTH_CACHE_SECONDS: ${BLOB_HEALTH_CACHE_SECONDS:-30}
     depends_on:
       rabbitmq: {condition: service_healthy}
 
@@ -170,29 +171,34 @@ services:
       AZURE_OPENAI_EMBEDDING_DIMENSIONS: ${AZURE_OPENAI_EMBEDDING_DIMENSIONS:-3072}
       AZURE_OPENAI_TIMEOUT_SECONDS: ${AZURE_OPENAI_TIMEOUT_SECONDS:-30}
       AZURE_OPENAI_MAX_RETRIES: ${AZURE_OPENAI_MAX_RETRIES:-3}
-      CHUNK_SIZE_TOKENS: ${CHUNK_SIZE_TOKENS:-600}
-      CHUNK_OVERLAP_TOKENS: ${CHUNK_OVERLAP_TOKENS:-80}
-      TOP_K: ${TOP_K:-4}
-      SIMILARITY_THRESHOLD: ${SIMILARITY_THRESHOLD:-0.75}
+      CHUNK_SIZE_TOKENS: ${CHUNK_SIZE_TOKENS:-1000}
+      CHUNK_OVERLAP_TOKENS: ${CHUNK_OVERLAP_TOKENS:-130}
+      TOP_K: ${TOP_K:-8}
+      SIMILARITY_THRESHOLD: ${SIMILARITY_THRESHOLD:-0.3}
       QDRANT_COLLECTION: ${QDRANT_COLLECTION:-bank_policies}
-      TEMPERATURE: ${TEMPERATURE:-0.2}
+      TEMPERATURE: ${TEMPERATURE:-0.3}
       TOP_P: ${TOP_P:-1.0}
       MAX_OUTPUT_TOKENS: ${MAX_OUTPUT_TOKENS:-500}
       MAX_INPUT_CHARS: ${MAX_INPUT_CHARS:-2000}
       LOW_CONFIDENCE_THRESHOLD: ${LOW_CONFIDENCE_THRESHOLD:-0.5}
-      PROMPT_RAG_VERSION: ${PROMPT_RAG_VERSION:-v3}
+      PROMPT_RAG_VERSION: ${PROMPT_RAG_VERSION:-v2}
       PROMPT_EXPLAIN_VERSION: ${PROMPT_EXPLAIN_VERSION:-v1}
       PRICE_CHAT_INPUT_PER_1M: ${PRICE_CHAT_INPUT_PER_1M:-1.25}
       PRICE_CHAT_OUTPUT_PER_1M: ${PRICE_CHAT_OUTPUT_PER_1M:-10.00}
       PRICE_EMBEDDING_PER_1M: ${PRICE_EMBEDDING_PER_1M:-0.13}
       AI_RATE_LIMIT_PER_MINUTE: ${AI_RATE_LIMIT_PER_MINUTE:-10}
+      AI_ADMIN_RATE_LIMIT_PER_MINUTE: ${AI_ADMIN_RATE_LIMIT_PER_MINUTE:-300}
+      SCOPE_LLM_CLASSIFIER: ${SCOPE_LLM_CLASSIFIER:-false}
+      AI_AUTO_INGEST_ON_DOCUMENT_EVENTS: ${AI_AUTO_INGEST_ON_DOCUMENT_EVENTS:-false}
     volumes:
       - ./prompts:/app/prompts:ro
     depends_on:
       ai-db: {condition: service_healthy}
       qdrant: {condition: service_healthy}
       rabbitmq: {condition: service_healthy}
-      document-service: {condition: service_healthy}
+      # document-service is only called during ingestion; its health depends on Azure Blob reachability,
+      # so it must not block the assistant (or the gateway) from starting.
+      document-service: {condition: service_started}
       account-service: {condition: service_healthy}
       transaction-service: {condition: service_healthy}
 
@@ -209,7 +215,7 @@ services:
       account-service: {condition: service_healthy}
       transaction-service: {condition: service_healthy}
       notification-service: {condition: service_healthy}
-      document-service: {condition: service_healthy}
+      document-service: {condition: service_started}
       ai-assistant-service: {condition: service_healthy}
 
 volumes:

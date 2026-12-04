@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kestrel Bank — AI-enabled retail banking demo (fictional bank).">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0b2545">
+  <title>Kestrel Bank</title>
+  <link rel="icon" type="image/svg+xml" href="/ui/assets/logo.svg">
+  <link rel="stylesheet" href="/ui/styles.css">
+  <script src="/ui/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Rendered by app.js: either the sign-in screen or the signed-in application shell. -->
+  <div id="root">
+    <div class="loading" role="status"><span class="spinner" aria-hidden="true"></span> Loading Kestrel Bank&hellip;</div>
+  </div>
+
+  <!-- Toast notifications (API errors carry code, message and correlation id). -->
+  <div id="toasts" class="toasts" aria-live="polite" aria-relevant="additions"></div>
+
+  <!-- Shared confirmation dialog. -->
+  <dialog id="confirm-dialog" class="modal" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <form method="dialog">
+      <div class="modal-body">
+        <h2 id="confirm-title">Are you sure?</h2>
+        <p id="confirm-text"></p>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" value="cancel" type="submit">Cancel</button>
+        <button class="btn btn-danger" value="ok" type="submit" id="confirm-ok">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript>
+    <div class="callout warning" style="margin: 24px;">
+      <div><strong>JavaScript is required.</strong> The Kestrel Bank demo UI is a single-page app; please enable JavaScript.</div>
+    </div>
+  </noscript>
+</body>
+</html>

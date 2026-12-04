@@ -1,0 +1,8 @@
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+python-multipart==0.0.34
+PyJWT==2.15.1
+pika==1.5.1
+azure-storage-blob==12.31.1
+azure-core==1.41.0
